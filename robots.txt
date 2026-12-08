@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /estudo-rentabilidade-quadra-copa-studios.pdf
 
 # Buscadores e assistentes de IA: acesso liberado
 User-agent: Googlebot
